@@ -16,7 +16,7 @@ $ cat ~/.focus
 
 #### currently up to...
 
-- climbing [tryhackme](https://tryhackme.com/p/mpck4) — ranked top ~12K world, ~1500 USA
+- climbing [tryhackme](https://tryhackme.com/p/mpck4) — ranked top ~9K world, ~1000 USA
 - listening [honAI](https://github.com/mpck4/HonAI) — ssh cowrie honeypot w/ ai triage
 - tracking [hungryhusky](https://hungryhusky.vercel.app/) — dining dollar tracker for NEU
 - and so on
